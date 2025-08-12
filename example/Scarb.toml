@@ -1,0 +1,13 @@
+[package]
+name = "dojo"
+description = "The Dojo Core library for autonomous worlds."
+cairo-version = "=2.12.0"
+edition = "2024_07"
+version = "1.0.0"
+
+[dependencies]
+dojo_macros = { path = "../macros" }
+starknet = "=2.12.0"
+
+[[target.starknet-contract]]
+sierra = true
